@@ -1,5 +1,7 @@
 # Amplify Starter
 
+Forked by Ansh Bhardwaj – Sharda University | ATRISI Amplify with AI prework
+
 Public starter repo for **Amplify with AI** prework and the 8-Day Builder Cohort.
 
 ## Quick start
